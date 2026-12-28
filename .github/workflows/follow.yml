@@ -1,0 +1,32 @@
+# Versions of Barq OS up to 20261227 look for updates in this repository. Every hour this takes over the list of the newest release
+# of barq-os, so they find it too.
+name: Follow the releases
+
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: follow
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: The list of the newest release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git clone -q --depth 1 "https://github.com/$GITHUB_REPOSITORY" .
+          ./follow.py
+          git add updates.json README.md
+          if git diff --cached --quiet; then echo "Nothing new."; exit; fi
+          version=$(jq -r .system.version updates.json)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Version $version"
+          git push -q "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY" HEAD:main
