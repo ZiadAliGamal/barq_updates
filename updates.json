@@ -2,5 +2,15 @@
   "format": 1,
   "updates": {},
   "patches": [],
-  "addons": []
+  "addons": [],
+  "system": {
+    "version": "20261228-2008",
+    "build": "1798488480",
+    "url": "https://github.com/ZiadAliGamal/barq-os/releases/download/v1.0-alpha-20261228-2008/BarqOS-1.0-alpha-20261228-2008-update.tar",
+    "size": 2022062080,
+    "sha256": "e37e713fa2bf6ab4a98bb3094ddd75054fbd9a7bca8362fe1459c7bc4ccf5678",
+    "flavor": "microg",
+    "requires": {},
+    "changes": []
+  }
 }
