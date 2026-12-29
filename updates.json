@@ -4,13 +4,20 @@
   "patches": [],
   "addons": [],
   "system": {
-    "version": "20261228-2008",
-    "build": "1798488480",
-    "url": "https://github.com/ZiadAliGamal/barq-os/releases/download/v1.0-alpha-20261228-2008/BarqOS-1.0-alpha-20261228-2008-update.tar",
-    "size": 2022062080,
-    "sha256": "e37e713fa2bf6ab4a98bb3094ddd75054fbd9a7bca8362fe1459c7bc4ccf5678",
+    "version": "20261229-1518",
+    "build": "1798557480",
+    "url": "https://github.com/ZiadAliGamal/barq-os/releases/download/v1.0-alpha-20261229-1518/BarqOS-1.0-alpha-20261229-1518-update.tar",
+    "size": 2023352320,
+    "sha256": "8bbf2ec6c89d71b4cfa23ff5c7f379103ded9e5e6867270a693a940dfed732a8",
     "flavor": "microg",
     "requires": {},
-    "changes": []
+    "changes": [
+      {
+        "from": "1798488480",
+        "url": "https://github.com/ZiadAliGamal/barq-os/releases/download/v1.0-alpha-20261229-1518/BarqOS-1.0-alpha-20261229-1518-update-from-20261228-2008.tar",
+        "size": 346951680,
+        "sha256": "428f4d00390af4777ad23c93616ea8d34edbc712b7351fa7e4853de10c8fa121"
+      }
+    ]
   }
 }
