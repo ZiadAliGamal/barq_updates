@@ -4,25 +4,37 @@
   "patches": [],
   "addons": [],
   "system": {
-    "version": "20261230-0846",
-    "build": "1798620360",
-    "url": "https://github.com/ZiadAliGamal/barq-os/releases/download/v1.0-alpha-20261230-0846/BarqOS-1.0-alpha-20261230-0846-update.tar",
-    "size": 1860894720,
-    "sha256": "683664b00c4121eb3d9f6a9472e3576c7ce954379f4c162db88729c2a888dbf6",
+    "version": "20261230-1537",
+    "build": "1798645020",
+    "url": "https://github.com/ZiadAliGamal/barq-os/releases/download/v1.0-alpha-20261230-1537/BarqOS-1.0-alpha-20261230-1537-update.tar",
+    "size": 1861017600,
+    "sha256": "d21e2f712b445544c46b27f51d50ca58ce49d4d0838286430b23b9e477c261d9",
     "flavor": "microg",
     "requires": {},
     "changes": [
       {
         "from": "1798488480",
-        "url": "https://github.com/ZiadAliGamal/barq-os/releases/download/v1.0-alpha-20261230-0846/BarqOS-1.0-alpha-20261230-0846-update-from-20261228-2008.tar",
-        "size": 368496640,
-        "sha256": "a92f62bf43ee98684535b9c28b1fed0666618b97614a176a86c13129edea1b1c"
+        "url": "https://github.com/ZiadAliGamal/barq-os/releases/download/v1.0-alpha-20261230-1537/BarqOS-1.0-alpha-20261230-1537-update-from-20261228-2008.tar",
+        "size": 356464640,
+        "sha256": "ca7c4aae2394c460f040fbc0d0f091b9b9b21b390b49fc82f493ae823d54a856"
       },
       {
         "from": "1798557480",
-        "url": "https://github.com/ZiadAliGamal/barq-os/releases/download/v1.0-alpha-20261230-0846/BarqOS-1.0-alpha-20261230-0846-update-from-20261229-1518.tar",
-        "size": 353607680,
-        "sha256": "4bba4840bdb04b62e5e98e87a5855aee1ec9a486b775a1567282024ad592935d"
+        "url": "https://github.com/ZiadAliGamal/barq-os/releases/download/v1.0-alpha-20261230-1537/BarqOS-1.0-alpha-20261230-1537-update-from-20261229-1518.tar",
+        "size": 356997120,
+        "sha256": "d607e03d0ff8ab677b56be67787f924746a6ce03dbb07ab5ed4d4de88c3e6e96"
+      },
+      {
+        "from": "1798620360",
+        "url": "https://github.com/ZiadAliGamal/barq-os/releases/download/v1.0-alpha-20261230-1537/BarqOS-1.0-alpha-20261230-1537-update-from-20261230-0846.tar",
+        "size": 341268480,
+        "sha256": "eec032809ca3ed1cca98c31bf066c2aa78730e9a7331dca2181cccac6f5d3c24"
+      },
+      {
+        "from": "1798630380",
+        "url": "https://github.com/ZiadAliGamal/barq-os/releases/download/v1.0-alpha-20261230-1537/BarqOS-1.0-alpha-20261230-1537-update-from-20261230-1133.tar",
+        "size": 327311360,
+        "sha256": "1c60679d0579ca7324f20423d333c2df811c9f1ca6d126a676e02e2e2809e317"
       }
     ]
   }
